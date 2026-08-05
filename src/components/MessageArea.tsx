@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef } from 'react';
-import { Globe, Lock, ShieldCheck, Clock, CheckCheck, Sparkles } from 'lucide-react';
+import { Globe, Lock, CheckCheck, Sparkles } from 'lucide-react';
 import { Message, Profile, ChatMode, TypingUser } from '@/types/chat';
 
 interface MessageAreaProps {

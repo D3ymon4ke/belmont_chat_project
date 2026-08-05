@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState, useRef, useEffect } from 'react';
-import { Send, Smile, Paperclip } from 'lucide-react';
+import React, { useState, useRef } from 'react';
+import { Send, Smile } from 'lucide-react';
 
 interface MessageInputProps {
   onSendMessage: (content: string) => void;

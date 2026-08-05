@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Globe, MessageCircle, Users, Plus, Search, UserCheck } from 'lucide-react';
+import { Globe, MessageCircle, Plus, Search } from 'lucide-react';
 import { Profile, ChatMode, Conversation } from '@/types/chat';
 
 interface ChatSidebarProps {

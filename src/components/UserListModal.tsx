@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { X, Search, MessageSquare, Shield, CheckCircle2 } from 'lucide-react';
+import { X, Search, MessageSquare } from 'lucide-react';
 import { Profile } from '@/types/chat';
 
 interface UserListModalProps {

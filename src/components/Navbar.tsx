@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { MessageSquare, User as UserIcon, LogOut, ShieldCheck, Sparkles } from 'lucide-react';
+import { MessageSquare, LogOut, Sparkles } from 'lucide-react';
 import { Profile } from '@/types/chat';
 
 interface NavbarProps {

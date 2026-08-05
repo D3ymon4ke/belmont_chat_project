@@ -116,7 +116,6 @@ export default function ChatPage() {
   useEffect(() => {
     if (!session || allProfiles.length === 0) return;
 
-    const currentUserId = session.user.id;
     const conversationMap = new Map<string, Conversation>();
 
     Object.entries(privateMessages).forEach(([otherId, msgs]) => {
